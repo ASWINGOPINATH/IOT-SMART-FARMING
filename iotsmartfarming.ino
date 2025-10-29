@@ -11,8 +11,8 @@
 #define BUZZER_PIN 25
 
 // ===== Wi-Fi Configuration =====
-const char* ssid = "Redmi 10A";        // 🔹 Replace with your Wi-Fi name
-const char* password = "f4a7ddtdxfi6s2i";        // 🔹 Replace with your Wi-Fi password
+const char* ssid = "";        // 🔹 Replace with your Wi-Fi name
+const char* password = "";        // 🔹 Replace with your Wi-Fi password
 
 WiFiServer server(80);
 DHT dht(DHTPIN, DHTTYPE);
@@ -154,3 +154,4 @@ void loop() {
     client.stop();
   }
 }
+
